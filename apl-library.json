@@ -1,20 +1,20 @@
 {
-  "name": "proces",
-  "package": "proces",
-  "version": "1.0.0",
-  "title": "مكتبة proces — مكتبة build للغة APL للغة APL",
-  "description": "مكتبة build للغة APL. كلمات عربية للغة APL تلف حزمة build.",
-  "entry": "proces_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "proces"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "proces"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-proces"
+ "name": "proces",
+ "package": "proces",
+ "version": "1.0.0",
+ "title": "مكتبة proces للغة APL",
+ "description": "مكتبة build للغة APL. كلمات عربية للغة APL تلف حزمة build.",
+ "entry": "proces_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "proces"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "proces"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-proces"
 }
